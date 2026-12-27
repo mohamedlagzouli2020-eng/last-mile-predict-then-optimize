@@ -26,7 +26,7 @@ Un pipeline *Predict-then-Optimize* naïf révèle vite une limite critique : **
    - Transformation des séries temporelles quotidiennes par zone en problème tabulaire (*lag_1*, *lag_7*, *moy_7j*, *moy_28j*, variables calendaires).
    - Découpage chronologique strict sans fuite de données (*Train* : 2017-06-29 → 2018-07-15, 7 640 lignes | *Test* : 2018-07-16 → 2018-08-20, 720 lignes / 36 jours).
    - Benchmark : **Naïf (Moyenne 7j)** vs **Random Forest** vs **XGBoost**.
-   - **Itération V2 :** Suppression du biais de tendance (retrait de `mois` + prédiction du résidu $y - \text{moy\_28j}$) et entraînement en **Régression Quantile** (*Pinball Loss* : P65, P75, P80).
+   - **Itération V2 :** Suppression du biais de tendance (retrait de `mois` + prédiction du résidu `y - moy_28j`) et entraînement en **Régression Quantile** (*Pinball Loss* : P65, P75, P80).
 3. **Optimisation des Tournées (Recherche Opérationnelle) :**
    - Décomposition en deux temps pour gérer les **livraisons fractionnées** (extraction des navettes directes pleines à 25 kg, puis résolution du CVRP résiduel).
    - Résolution avec **Google OR-Tools** (`PATH_CHEAPEST_ARC` + métaheuristique `GUIDED_LOCAL_SEARCH`), comparée à une heuristique **Baseline (Plus Proche Voisin)**.
