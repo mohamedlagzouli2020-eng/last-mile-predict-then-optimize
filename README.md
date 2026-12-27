@@ -75,10 +75,13 @@ Un pipeline *Predict-then-Optimize* naïf révèle vite une limite critique : **
 
 ## 5. Visualisations
 
-*(Ajoute ici tes images exportées depuis Colab dans un dossier `images/`)*
-- `images/ml_predictions_vs_reel.png` — Prédictions vs Demande réelle & Feature Importance
-- `images/arbitrage_v1_vs_v2.png` — Correction du biais & Frontière Distance vs Taux de service
-- `carte_tournees_sao_paulo.html` — Carte interactive Folium des tournées optimisées
+### Backtest V1 : Capacité planifiée vs Demande réelle & Arbitrage Distance/Service
+![Backtest V1](download%20(3).png)
+
+### Itération V2 : Correction du biais & Frontière Distance vs Taux de service (Quantiles)
+![Arbitrage V1 vs V2](download%20(4).png)
+
+- **Carte interactive des tournées optimisées (Folium) :** [`carte_tournees_sao_paulo.html`](carte_tournees_sao_paulo.html)
 
 ---
 
